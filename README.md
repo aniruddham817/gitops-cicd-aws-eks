@@ -6,6 +6,12 @@ service is verified and scanned by Jenkins, packaged as a Docker image,
 and deployed to Amazon EKS by ArgoCD using GitOps — the pipeline never
 touches the cluster directly, it only commits the new image tag to Git.
 
+## Screenshots
+
+![App home page running locally](docs/screenshots/app-home.png)
+
+*App home page running locally.*
+
 ## Architecture
 
 ```mermaid
