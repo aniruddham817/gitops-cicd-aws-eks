@@ -12,6 +12,18 @@ touches the cluster directly, it only commits the new image tag to Git.
 
 *App home page running locally.*
 
+![Live /health, /ready and /api/info responses from the local service](docs/screenshots/health-api.png)
+
+*Live /health, /ready and /api/info responses from the local service.*
+
+![GitOps architecture: Jenkins builds, ArgoCD syncs, EKS runs the service](docs/screenshots/architecture.png)
+
+*GitOps architecture: Jenkins builds, ArgoCD syncs, EKS runs the service.*
+
+![Jenkins pipeline stages from checkout to EKS rollout](docs/screenshots/pipeline-stages.png)
+
+*Jenkins pipeline stages from checkout to EKS rollout.*
+
 ## Architecture
 
 ```mermaid
