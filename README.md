@@ -135,7 +135,8 @@ docker run --rm -p 3000:3000 gitops-cicd-aws-eks
 ```bash
 cd terraform
 cp terraform.tfvars.example terraform.tfvars   # adjust region/sizes
-terraform init
+cp backend.hcl.example backend.hcl   # fill in your S3 bucket + DynamoDB lock table
+terraform init -backend-config=backend.hcl
 terraform plan
 terraform apply
 aws eks update-kubeconfig --region ap-south-1 --name gitops-demo-cluster

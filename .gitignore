@@ -27,3 +27,4 @@ terraform.rc
 .vscode/
 *.swp
 Thumbs.db
+backend.hcl
